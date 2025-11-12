@@ -30,8 +30,14 @@ Traditional EMI approval systems rely heavily on manual evaluations, often leadi
 - **Targets:**  
   - *Classification:* EMI Eligibility (3 classes)  
   - *Regression:* Max Monthly EMI (continuous)  
-- **Scenarios:** E-commerce, Home Appliances, Vehicle, Personal Loan, Education  
+- **Scenarios:** E-commerce, Home Appliances, Vehicle, Personal Loan, Education
 
+## 📂 Dataset Access
+
+Due to dataset size constraints, the complete 400,000-record dataset is hosted externally.  
+You can download it using the link below:
+
+👉 [Download EMI Dataset (Google Drive)](https://drive.google.com/file/d/1WaZp7YJK2lan5MTdKlvuPfzOpSV8_u2r/view?usp=sharing)
 ---
 
 ## ⚙️ **Tech Stack**
@@ -131,7 +137,6 @@ Then open [http://localhost:5000](http://localhost:5000) in your browser.
 ```
 📦 EMIPredict-AI-Financial-Risk-Assessment
 ├── app.py                         # Streamlit app
-├── emi_prediction_dataset.csv      # Dataset (if included)
 ├── feature_columns.pkl             # Saved training feature schema
 ├── requirements.txt
 ├── EMI-PredictAI.ipynb
